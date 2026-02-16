@@ -827,7 +827,7 @@
               },
               {
                 "group": "Guides",
-                "pages": ["start/openclaw"]
+                "pages": ["start/openclaw", "start/openclaw-tool-blog"]
               }
             ]
           },
